@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поисковые запросы в Google и Yandex</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-left: 5px solid #667eea;
+            background: #f8f9fa;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            color: #4a6491;
+            margin: 15px 0 10px;
+            font-size: 1.2rem;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .example {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 3px solid #667eea;
+        }
+        
+        code {
+            background: #2c3e50;
+            color: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .conclusion {
+            background: #e8f4f8;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 1px solid #bee5eb;
+        }
+        
+        .author {
+            text-align: right;
+            font-style: italic;
+            margin-top: 10px;
+            color: #6c757d;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Поисковые запросы в Google и Yandex</h1>
+            <p class="subtitle">Правильное оформление запросов для эффективного поиска информации</p>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Основы поисковых запросов</h2>
+                <p>Поисковые системы Google и Yandex используют сложные алгоритмы для обработки запросов. Правильное оформление запроса помогает найти именно ту информацию, которая вам нужна.</p>
+                
+                <h3>Базовые принципы:</h3>
+                <ul>
+                    <li>Используйте ключевые слова, наиболее точно описывающие то, что вы ищете</li>
+                    <li>Пишите запросы на естественном языке</li>
+                    <li>Указывайте конкретные параметры, если это необходимо</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Поиск по параметрам</h2>
+                <p>Для точного поиска по конкретным параметрам используйте специальные операторы и уточнения.</p>
+                
+                <div class="example">
+                    <strong>Примеры:</strong><br>
+                    <code>"купить ноутбук ASUS i7"</code> - поиск точной фразы<br>
+                    <code>купить ноутбук -б/у</code> - исключение слов (знак минус)<br>
+                    <code>site:wikipedia.org искусственный интеллект</code> - поиск на определенном сайте
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Поиск по времени</h2>
+                <p>Для поиска актуальной информации или материалов за определенный период используйте фильтры по дате.</p>
+                
+                <div class="example">
+                    <strong>Способы фильтрации по времени:</strong><br>
+                    • В Google: инструменты поиска → Любое время → Выбрать период<br>
+                    • В Yandex: выбрать период в настройках поиска<br>
+                    • Использовать операторы: <code>after:2023</code>, <code>before:2020</code>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Поиск по типу файлов</h2>
+                <p>Можно искать определенные типы документов и файлов с помощью специальных операторов.</p>
+                
+                <div class="example">
+                    <strong>Операторы для поиска по типу:</strong><br>
+                    <code>filetype:pdf учебник физики</code> - поиск PDF файлов<br>
+                    <code>filetype:docx отчет</code> - поиск документов Word<br>
+                    <code>filetype:ppt презентация</code> - поиск презентаций
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Поиск по условиям</h2>
+                <p>Для сложных поисковых запросов используйте комбинации операторов и условий.</p>
+                
+                <div class="example">
+                    <strong>Сложные запросы:</strong><br>
+                    <code>"искусственный интеллект" AND машинное обучение</code> - поиск документов, содержащих оба термина<br>
+                    <code>курсы программирования OR IT обучение</code> - поиск по одному из условий<br>
+                    <code>(Python OR JavaScript) курсы для начинающих</code> - группировка условий
+                </div>
+            </div>
+            
+            <div class="conclusion">
+                <h2>Результаты работы</h2>
+                <p>Работа выполнена учеником 9-Б класса Alex7n_Demi9. В ходе данной практической работы я научился:</p>
+                <ul>
+                    <li>Создавать одностраничные сайты с использованием HTML и CSS</li>
+                    <li>Применять современные техники веб-дизайна и адаптивной верстки</li>
+                    <li>Правильно оформлять поисковые запросы в Google и Yandex</li>
+                    <li>Использовать различные операторы для точного поиска информации</li>
+                    <li>Структурировать информацию и представлять ее в понятном виде</li>
+                    <li>Работать с градиентами, тенями и другими CSS-свойствами для создания визуально привлекательного интерфейса</li>
+                </ul>
+                <p>Эта работа помогла мне лучше понять принципы работы поисковых систем и основы веб-разработки.</p>
+                <div class="author">Alex7n_Demi9, 9-Б класс</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Практическая работа по информатике © 2023</p>
+        </footer>
+    </div>
+</body>
+</html>
